@@ -1,0 +1,50 @@
+/* Optional sidebar presentation. Native geometry and breakpoints stay authoritative. */
+body.alhwao-soft-sidebar #adminmenuback,
+body.alhwao-soft-sidebar #adminmenuwrap,
+body.alhwao-soft-sidebar #adminmenu { background: #f1f5f9; }
+body.alhwao-soft-sidebar #adminmenuwrap { box-shadow: inset 0 0 0 1px #dbe3ec; }
+body.alhwao-soft-sidebar #adminmenu > li:not(.wp-menu-separator) { margin-block: 4px; }
+body.alhwao-soft-sidebar #adminmenu > li > a.menu-top {
+    background: #f8fafc;
+    color: #334155;
+    border-radius: 7px;
+    box-shadow: inset 0 0 0 1px #e2e8f0;
+    margin-inline: 5px;
+    width: auto;
+}
+body.alhwao-soft-sidebar #adminmenu li.menu-top > a.menu-top .wp-menu-image::before { color: #64748b; }
+/* Native image icons are often white for the dark admin scheme. Keep them legible here. */
+body.alhwao-soft-sidebar #adminmenu div.wp-menu-image img,
+body.alhwao-soft-sidebar #adminmenu div.wp-menu-image.svg { filter: brightness(.45); opacity: 1; }
+body.alhwao-soft-sidebar #adminmenu li.menu-top:hover > a.menu-top,
+body.alhwao-soft-sidebar #adminmenu li.opensub > a.menu-top,
+body.alhwao-soft-sidebar #adminmenu a.menu-top:focus { color: #1e3a5f; background: #e4edf6; }
+body.alhwao-soft-sidebar #adminmenu li.wp-has-current-submenu > a.wp-has-current-submenu,
+body.alhwao-soft-sidebar #adminmenu li.current > a.menu-top {
+    background: #dce9f6;
+    color: #183f65;
+    box-shadow: inset 0 0 0 1px #b8cee3;
+}
+body.alhwao-soft-sidebar #adminmenu li.menu-top:hover > a.menu-top .wp-menu-image::before,
+body.alhwao-soft-sidebar #adminmenu li.menu-top.current > a.menu-top .wp-menu-image::before,
+body.alhwao-soft-sidebar #adminmenu li.menu-top.wp-has-current-submenu > a.menu-top .wp-menu-image::before { color: #385f85; }
+body.alhwao-soft-sidebar #adminmenu .wp-submenu { background: #f1f5f9; box-shadow: inset 0 0 0 1px #dbe3ec; }
+body.alhwao-soft-sidebar #adminmenu .wp-submenu a,
+body.alhwao-soft-sidebar #adminmenu .wp-submenu .wp-submenu-head { color: #475569; border-radius: 4px; margin-inline: 4px; }
+body.alhwao-soft-sidebar #adminmenu .wp-submenu a:hover,
+body.alhwao-soft-sidebar #adminmenu .wp-submenu a:focus,
+body.alhwao-soft-sidebar #adminmenu .wp-submenu li.current a { background: #e0eaf4; color: #183f65; }
+body.alhwao-soft-sidebar #adminmenu a:focus-visible { outline: 2px solid #385f85; outline-offset: -3px; }
+body.alhwao-soft-sidebar #adminmenu .alhwao-header { margin-block-start: 14px; border-block-start-color: #cbd5e1; }
+body.alhwao-soft-sidebar #adminmenu .alhwao-member > a.menu-top { border-inline-start-color: #8aa9c7; }
+body.alhwao-soft-sidebar #adminmenu .alhwao-count { background: #e0e8f0; color: #475569; }
+body.alhwao-soft-sidebar #collapse-button { color: #475569; }
+body.alhwao-soft-sidebar #collapse-button:hover,
+body.alhwao-soft-sidebar #collapse-button:focus { color: #183f65; }
+body.alhwao-soft-sidebar.folded #adminmenu > li > a.menu-top { margin-inline: 0; }
+@media (max-width: 960px) and (min-width: 783px) {
+    body.alhwao-soft-sidebar.auto-fold #adminmenu > li > a.menu-top { margin-inline: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+    body.alhwao-soft-sidebar #adminmenu a { transition: none; }
+}

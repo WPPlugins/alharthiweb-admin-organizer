@@ -1,0 +1,238 @@
+# GPL-2.0-or-later
+msgid ""
+msgstr "Project-Id-Version: Alharthiweb Admin Organizer 1.3.2\nLanguage: \nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+msgid "%d missing or inaccessible menu choices will be retained and applied if those menus return."
+msgstr ""
+
+msgid "A calm, light sidebar with gentle borders, rounded items and clearer spacing. Works independently of menu organization. Turn off and save to restore your WordPress color scheme."
+msgstr ""
+
+msgid "A clearer menu for your clients"
+msgstr ""
+
+msgid "Admin Organizer"
+msgstr ""
+
+msgid "All changes saved"
+msgstr ""
+
+msgid "Another Admin Organizer edition is active. Keep one edition active to organize your menu."
+msgstr ""
+
+msgid "Assigned users will use the next matching layout or the default menu. This cannot be undone unless you have an export."
+msgstr ""
+
+msgid "Cancel import"
+msgstr ""
+
+msgid "Choices for missing plugins are retained. Unassigned menus remain directly accessible."
+msgstr ""
+
+msgid "Choose a section to continue. Your existing permissions still apply."
+msgstr ""
+
+msgid "Choose where menus appear"
+msgstr ""
+
+msgid "Create a layout"
+msgstr ""
+
+msgid "Create a reusable arrangement for each team. The first matching role layout wins; otherwise the default applies. Permissions always come from WordPress."
+msgstr ""
+
+msgid "Default layout: %s"
+msgstr ""
+
+msgid "Delete this layout"
+msgstr ""
+
+msgid "Direct access"
+msgstr ""
+
+msgid "Download layouts"
+msgstr ""
+
+msgid "Edit selected layout"
+msgstr ""
+
+msgid "Export layout names, menu choices and role assignments. No user accounts, passwords or website addresses are included."
+msgstr ""
+
+msgid "Find a menu"
+msgstr ""
+
+msgid "Free default menu"
+msgstr ""
+
+msgid "Group name"
+msgstr ""
+
+msgid "Groups"
+msgstr ""
+
+msgid "Groups respond to Enter, Space and Escape. Without JavaScript, groups stay expanded and their headings open shortcut pages; submenu links remain with their original parents. Network administration is unchanged."
+msgstr ""
+
+msgid "Import and export layouts"
+msgstr ""
+
+msgid "Import cancelled. Saved layouts were not changed."
+msgstr ""
+
+msgid "Keep each item with its parent, or move it into direct access or a group. Original permissions and destinations still apply."
+msgstr ""
+
+msgid "Keep everyday work in view. Put site tools in an easy-to-find group."
+msgstr ""
+
+msgid "Keep with parent"
+msgstr ""
+
+msgid "Layout deleted."
+msgstr ""
+
+msgid "Layout name"
+msgstr ""
+
+msgid "Layout priority (1 is first)"
+msgstr ""
+
+msgid "Layout saved."
+msgstr ""
+
+msgid "Layouts imported."
+msgstr ""
+
+msgid "Menu placement"
+msgstr ""
+
+msgid "Menu preview"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "New layout"
+msgstr ""
+
+msgid "New plugin menus stay visible. Submenus and access permissions are preserved."
+msgstr ""
+
+msgid "No matching menus."
+msgstr ""
+
+msgid "No menus in this group."
+msgstr ""
+
+msgid "Order"
+msgstr ""
+
+msgid "Organize menus"
+msgstr ""
+
+msgid "Organize the sidebar"
+msgstr ""
+
+msgid "Paste exported JSON (maximum 2 MB)"
+msgstr ""
+
+msgid "Preview import"
+msgstr ""
+
+msgid "Preview of your visible menus. Save to apply. Role layouts may differ."
+msgstr ""
+
+msgid "Private Owner Edition — all layout tools are included."
+msgstr ""
+
+msgid "Pro test package — private evaluation only. Commercial licensing is not configured."
+msgstr ""
+
+msgid "Recommended layout"
+msgstr ""
+
+msgid "Recovery, privacy and keyboard help"
+msgstr ""
+
+msgid "Remove this saved layout"
+msgstr ""
+
+msgid "Replace saved layouts with this import"
+msgstr ""
+
+msgid "Review import before applying"
+msgstr ""
+
+msgid "Roles:"
+msgstr ""
+
+msgid "Save layout"
+msgstr ""
+
+msgid "Save menu"
+msgstr ""
+
+msgid "Saved client layouts"
+msgstr ""
+
+msgid "Saved layouts"
+msgstr ""
+
+msgid "Set names and order. Blank names remove a group and return its menus to direct access. Save to add more groups, up to 20."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Settings stay in this WordPress site. No tracking or external services are used. Group open state is stored only for the current browser session. Organization never grants or removes access."
+msgstr ""
+
+msgid "Show main menus directly"
+msgstr ""
+
+msgid "Sidebar appearance"
+msgstr ""
+
+msgid "Site tools"
+msgstr ""
+
+msgid "Submenus"
+msgstr ""
+
+msgid "The layout file is invalid or exceeds the supported limits. Use an Admin Organizer export with up to 10 layouts, 20 groups per layout and 1,000 menu choices."
+msgstr ""
+
+msgid "This replaces saved layouts and their role assignments. Your Free default menu remains unchanged. The preview expires after 10 minutes."
+msgstr ""
+
+msgid "Turn off and save to restore the usual sidebar while keeping your choices."
+msgstr ""
+
+msgid "Unavailable roles are retained and will apply only if WordPress registers them later:"
+msgstr ""
+
+msgid "Unsaved changes"
+msgstr ""
+
+msgid "Use Organize menus in the top toolbar or Settings on the Plugins screen to return here. Turn organization off and save for immediate recovery. Deactivation restores native navigation and retains settings."
+msgstr ""
+
+msgid "Use as default when no role layout matches"
+msgstr ""
+
+msgid "Use for these existing roles"
+msgstr ""
+
+msgid "Use softer sidebar styling"
+msgstr ""
+
+msgid "You cannot access this page."
+msgstr ""
+
+msgid "You cannot change these settings."
+msgstr ""
+
+msgid "Your default menu"
+msgstr ""
+

@@ -1,0 +1,7 @@
+Alharthiweb Admin Organizer production SDK provenance
+Freemius WordPress SDK 2.13.4, GPL-3.0-only.
+Upstream: https://github.com/Freemius/wordpress-sdk/tree/2.13.4
+Reuses the factory's inspected five policy hooks from its pinned Barcode SDK.
+Only the local policy error's text domain changes to alharthiweb-admin-organizer.
+Product-specific adapters disable Free remote updates/install and edition auto-deactivation.
+All first-party and vendor PHP is human-readable. The SDK's unused bundled React pricing application is excluded; in-plugin pricing is disabled.

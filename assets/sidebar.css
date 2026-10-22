@@ -1,0 +1,9 @@
+#adminmenu .alhwao-header { margin-block-start: 10px; border-block-start: 1px solid #ffffff29; }
+#adminmenu .alhwao-header > a { font-weight: 600; }
+#adminmenu .alhwao-count { display: inline-block; margin-inline-start: 6px; padding: 0 5px; border-radius: 8px; background: #ffffff25; font-size: 11px; line-height: 17px; }
+#adminmenu .alhwao-header > a[aria-expanded] .wp-menu-name::after { content: '⌄'; float: inline-end; margin-inline-end: 4px; }
+#adminmenu .alhwao-open > a[aria-expanded] .wp-menu-name::after { content: '⌃'; }
+#adminmenu .alhwao-member > a.menu-top { border-inline-start: 3px solid #7ea7c7; }
+#adminmenu .alhwao-empty-parent { display: none !important; }
+#adminmenu .alhwao-promoted > a { min-height: 34px; }
+@media (prefers-reduced-motion: reduce) { #adminmenu .alhwao-header * { transition: none; } }
