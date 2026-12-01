@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Alharthiweb Admin Organizer
  * Description: Give clients a clearer WordPress menu with practical, accessible groups.
- * Version: 1.3.6
+ * Version: 1.3.7
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * Author: Moayad Alharthi
@@ -33,7 +33,7 @@ if ( defined( 'ALHWAO_FILE' ) ) {
     return;
 }
 // Edition constants and the isolated module are supplied by the deterministic builder.
-define( 'ALHWAO_VERSION', '1.3.6' );
+define( 'ALHWAO_VERSION', '1.3.7' );
 define( 'ALHWAO_FILE', __FILE__ );
 /**
  * Return the product-specific licensing instance.
@@ -91,3 +91,8 @@ add_action( 'plugins_loaded', static function () {
     require_once __DIR__ . '/includes/class-submenus.php';
     Organizer::boot();
 } );
+
+if ( is_admin() ) {
+    require_once __DIR__ . '/includes/class-more-plugins.php';
+    \Alharthiweb\AdminOrganizer\More_Plugins::boot();
+}

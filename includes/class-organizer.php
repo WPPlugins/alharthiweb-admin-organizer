@@ -533,10 +533,15 @@ final class Organizer {
 		if ( ! current_user_can( 'manage_options' ) ) {
 			wp_die( esc_html__( 'You cannot change these settings.', 'alharthiweb-admin-organizer' ) );
 		}
+        if ( More_Plugins::selected() ) {
+            More_Plugins::render();
+            return;
+        }
 		$s = self::settings();
 		?>
 		<div class="wrap alhwao-settings" lang="<?php echo esc_attr( Language::use_site_language() ? str_replace( '_', '-', get_user_locale() ) : 'en' ); ?>">
 			<header class="alhwao-intro"><span class="alhwao-eyebrow">ALHARTHIWEB</span><h1><?php esc_html_e( 'A clearer menu for your clients', 'alharthiweb-admin-organizer' ); ?></h1><p><?php esc_html_e( 'Keep everyday work in view. Put site tools in an easy-to-find group.', 'alharthiweb-admin-organizer' ); ?></p></header>
+			<?php More_Plugins::link(); ?>
 			<?php settings_errors( self::OPTION ); ?>
 			<?php do_action( 'alhwao_edition_notice' ); ?>
 			<form action="<?php echo esc_url( admin_url( 'options.php' ) ); ?>" method="post" id="alhwao-settings-form" class="alhwao-editor" data-alhwao-unsaved>

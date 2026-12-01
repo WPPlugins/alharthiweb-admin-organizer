@@ -5,7 +5,7 @@ Tags: admin, dashboard, menus, organization
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.6
+Stable tag: 1.3.7
 License: GPL-3.0-only
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -35,6 +35,13 @@ Service: https://freemius.com/
 Privacy: https://freemius.com/privacy/
 Terms: https://freemius.com/terms/
 SDK source and policy adaptations: vendor/freemius/POLICY-PATCH.txt and the human-readable bundled PHP source. No product-specific analytics or advertising tracking is added.
+
+= Optional WordPress.org plugin directory =
+
+More Plugins displays the included official Alharthi Web artwork locally, without account setup, an icon activation step, or network requests. A site administrator can optionally enable directory sync in More Plugins > Directory sync and privacy. When enabled, opening the admin tab can retrieve public names, summaries and icon addresses from https://api.wordpress.org/plugins/info/1.2/ and cache the response. WordPress.org receives the publisher query and server IP, not your site URL, account details or customer data. When official remote artwork is loaded, the administrator browser uses only https://ps.w.org/ with no referrer. The image server receives the browser IP. See https://wordpress.org/about/privacy/. No analytics or remote code is loaded. Existing consent is honored; earlier metadata-only consent does not grant permission for remote images. Turning off directory sync clears its cached results and leaves the included official icons visible.
+
+WordPress.org directory API reference: https://developer.wordpress.org/reference/functions/plugins_api/
+WordPress.org privacy policy: https://wordpress.org/about/privacy/
 
 == Installation ==
 
@@ -73,6 +80,10 @@ Orders keeps the same placement when switching between HPOS and legacy order sto
 2. Organized sidebar with accessible groups and unchanged submenu links.
 
 == Changelog ==
+
+= 1.3.7 =
+* Add a More Plugins tab that shows the included official Alharthi Web icons immediately.
+* Keep optional WordPress.org discovery in the collapsed Directory sync and privacy section.
 
 = 1.3.6 =
 * Keep directory-only artwork and translation packs out of the public plugin package.
