@@ -5,7 +5,7 @@ Tags: admin, dashboard, menus, organization
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.7
+Stable tag: 1.3.8
 License: GPL-3.0-only
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -80,6 +80,10 @@ Orders keeps the same placement when switching between HPOS and legacy order sto
 2. Organized sidebar with accessible groups and unchanged submenu links.
 
 == Changelog ==
+
+= 1.3.8 =
+* Add a clear, optional Upgrade to Pro button beside the Pro feature explanation and on the Plugins screen. Free remains available without an account; Pro installation stays manual.
+
 
 = 1.3.7 =
 * Add a More Plugins tab that shows the included official Alharthi Web icons immediately.

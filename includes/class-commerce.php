@@ -25,6 +25,7 @@ final class Commerce {
 
 	/** Bind the supported SDK account UI to the existing workflow. @return void */
 	public static function boot() {
+		add_filter( 'plugin_action_links_' . plugin_basename( ALHWAO_FILE ), array( __CLASS__, 'upgrade_action_links' ), 100 );
 		$sdk = alhwao_fs();
 		$sdk->add_filter( 'deactivate_on_activation', '__return_false' );
 		add_action( 'alhwao_edition_notice', array( __CLASS__, 'license_panel' ), 5 );
@@ -46,7 +47,9 @@ final class Commerce {
 		}
 		$sdk = alhwao_fs();
 		if ( ! $sdk->is_premium() ) {
-			echo '<p class="alhwao-edition">' . esc_html__( 'Pro adds multiple groups, role layouts and layout import/export. Pro is a separate download; a license does not add those tools to this Free package.', 'alharthiweb-admin-organizer' ) . '</p>';
+			echo '<section class="alhwao-card alhwao-edition"><h2>' . esc_html__( 'More with Pro', 'alharthiweb-admin-organizer' ) . '</h2><p>' . esc_html__( 'Pro adds multiple groups, role layouts and layout import/export. Pro is a separate download; a license does not add those tools to this Free package.', 'alharthiweb-admin-organizer' ) . '</p>';
+			self::upgrade_button();
+			echo '</section>';
 			return;
 		}
 		echo '<div class="alhwao-edition"><strong>' . esc_html__( 'Pro license', 'alharthiweb-admin-organizer' ) . '</strong><p>';
@@ -99,5 +102,30 @@ final class Commerce {
 			return new \WP_Error( 'alhwao_free_wordpress_updates', __( 'The Free edition receives updates through WordPress.org. Install Pro manually using your purchase download.', 'alharthiweb-admin-organizer' ) );
 		}
 		return $response;
+	}
+	/** Verified hosted checkout for this product; opened only by an explicit click. @return string */
+	public static function upgrade_url() {
+		return 'https://checkout.freemius.com/product/41866/plan/73457/licenses/1/currency/usd/?billing_cycle=lifetime';
+	}
+
+	/** Render one contextual Free upgrade action without connecting an account. @return void */
+	public static function upgrade_button() {
+		if ( ! current_user_can( 'manage_options' ) || alhwao_fs()->is_premium() ) {
+			return;
+		}
+		echo '<p><a class="button button-primary alharthiweb-upgrade" href="' . esc_url( self::upgrade_url() ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Upgrade to Pro', 'alharthiweb-admin-organizer' ) . '</a></p>';
+	}
+
+	/**
+	 * Keep one matching upgrade shortcut on this plugin's native Plugins row.
+	 *
+	 * @param array $links Existing action links.
+	 * @return array
+	 */
+	public static function upgrade_action_links( $links ) {
+		if ( current_user_can( 'manage_options' ) && ! alhwao_fs()->is_premium() ) {
+			$links['upgrade'] = '<a href="' . esc_url( self::upgrade_url() ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Upgrade to Pro', 'alharthiweb-admin-organizer' ) . '</a>';
+		}
+		return $links;
 	}
 }
